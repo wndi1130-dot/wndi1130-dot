@@ -23,7 +23,7 @@ Gray is before, amber is after. I measured all of these on my own PC, so expect 
 
 ## Fixes in other people's projects
 
-So far [22 of my pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Awndi1130-dot+-user%3Awndi1130-dot+-user%3Arnlwpql0928-ui&type=pullrequests) have been merged into 13 projects (as of December 30, 2026).
+[More than 20 of my pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Awndi1130-dot+-user%3Awndi1130-dot+-user%3Arnlwpql0928-ui&type=pullrequests) have been merged into over 10 projects.
 
 | Project | What was wrong |
 |---|---|

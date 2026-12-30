@@ -23,7 +23,7 @@
 
 ## 남의 저장소에 보탠 것
 
-버그를 찾아서 고쳐 보낸 것 중 [22건](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Awndi1130-dot+-user%3Awndi1130-dot+-user%3Arnlwpql0928-ui&type=pullrequests)이 저장소 13곳에 합쳐졌음(2026년 12월 30일까지).
+버그를 찾아서 고쳐 보낸 것이 다른 저장소 10여 곳에 [20건 넘게](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Awndi1130-dot+-user%3Awndi1130-dot+-user%3Arnlwpql0928-ui&type=pullrequests) 합쳐졌음.
 
 | 저장소 | 고친 것 |
 |---|---|
