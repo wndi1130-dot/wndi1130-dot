@@ -1,66 +1,104 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg"><img src="assets/hero-en-light.svg" width="100%" alt="Seokhwan An. When I need something, I build it. A swallow drawn with vertical bars."></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg"><img src="assets/hero-en-light.svg" width="100%" alt="Seokhwan An. The last 34 weeks of my GitHub contribution graph, drawn as a concrete building."></picture></p>
 
-I'm a third-year business student at Jeonbuk National University in Korea. Programming isn’t my major, but when I need something I build it, mostly in Rust. Gwijebi, the red-rumped swallow, is my one-person team name for competitions. The bird builds its nest under the eaves, one pellet of mud at a time.
+### When I need something, I build it
+
+I’m a third-year business student at Jeonbuk National University in Korea. I enter competitions as **Gwijebi**, a team of one. It’s the Korean name for the red-rumped swallow, which builds its nest out of mud.
+
+The building above is the last 34 weeks of my GitHub contribution graph. Busier days get deeper windows, and the lights come on in dark mode. Painted windows are days I won an award. The rebar on the right is there because it’s still under construction.
 
 [Portfolio (Korean)](https://wndi1130-dot.github.io/) · [Blog (Korean)](https://wndi1130-dot.github.io/blog/) · [Threads](https://www.threads.com/@wndi1130) · [X](https://x.com/rnlwpql1234) · [한국어](README.md)
 
-## Selected work
+## Projects
 
-<a href="https://github.com/wndi1130-dot/archos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-archos-en-dark.svg"><img src="assets/card-archos-en-light.svg" width="412" alt="ArchOS. Finds why a building’s cost changed and puts it on the drawing, on one A4 page"></picture></a>
-<a href="https://github.com/rnlwpql0928-ui/shutout"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shutout-en-dark.svg"><img src="assets/card-shutout-en-light.svg" width="412" alt="Shut Out. Counts who a drug’s label covers but its trials would have turned away"></picture></a>
-<a href="https://github.com/wndi1130-dot/night-relay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-night-relay-en-dark.svg"><img src="assets/card-night-relay-en-light.svg" width="412" alt="NIGHT RELAY(First Prize). Scan your receipt to ask the next bar for. a table If it says no, the next one is asked"></picture></a>
-<a href="https://github.com/wndi1130-dot/ansim-ieum-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ansim-ieum-en-dark.svg"><img src="assets/card-ansim-ieum-en-light.svg" width="412" alt="Ansim Rhythm Ieum. Reads the daily rhythm of an older person living alone, with sensors and no camera"></picture></a>
-<a href="https://github.com/rnlwpql0928-ui/kr-law-atlas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-law-atlas-en-dark.svg"><img src="assets/card-law-atlas-en-light.svg" width="412" alt="Korean Law Atlas. A map of how Korean statutes cite each other, and where a citation is broken"></picture></a>
-<a href="https://github.com/wndi1130-dot/boteye"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-boteye-en-dark.svg"><img src="assets/card-boteye-en-light.svg" width="412" alt="BotEye. Shows how much of your site an AI crawler can read when it doesn’t run JavaScript"></picture></a>
+Click an image to open the live demo.
 
-These run in the browser, nothing to install: [ArchOS](https://wndi1130-dot.github.io/archos/) · [Shut Out](https://rnlwpql0928-ui.github.io/shutout/) · [NIGHT RELAY](https://night-relay-893737404072.asia-northeast3.run.app) · [Ansim Rhythm Ieum](https://wndi1130-dot.github.io/ansim-ieum-demo/) · [Korean Law Atlas](https://rnlwpql0928-ui.github.io/kr-law-atlas/) · [Terms Radar](https://terms-radar-2026.vercel.app)
+<p>
+<a href="https://wndi1130-dot.github.io/simin-gamsi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/simin-en-dark.svg"><img src="assets/simin-en-light.svg" width="420" alt="Simin Gamsi. Was this public money well spent? Find it on a map, then check the source"></picture></a>
+<a href="https://rnlwpql0928-ui.github.io/shutout/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shutout-en-dark.svg"><img src="assets/shutout-en-light.svg" width="420" alt="Shut Out. Counts the people a drug’s label covers but its trial would have turned away"></picture></a>
+<a href="https://wndi1130-dot.github.io/five-handles/tour.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/five-en-dark.svg"><img src="assets/five-en-light.svg" width="420" alt="FIVE HANDLES. Five people, one key each, one golden cup. Nobody lifts it alone"></picture></a>
+<a href="https://works-on-paper.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-en-dark.svg"><img src="assets/paper-en-light.svg" width="420" alt="Works on Paper. A sheet of paper that is an AI agent. Scan it and it answers in your language"></picture></a>
+<a href="https://wndi1130-dot.github.io/kr-industry-map/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/industry-en-dark.svg"><img src="assets/industry-en-light.svg" width="420" alt="Korea Industry Map. 1,206 industries across 228 districts, unfolded on a single map"></picture></a>
+<a href="https://night-relay-893737404072.asia-northeast3.run.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night-relay-en-dark.svg"><img src="assets/night-relay-en-light.svg" width="420" alt="NIGHT RELAY (First prize). Scan your receipt and it finds the next place with a free table"></picture></a>
+<a href="https://wndi1130-dot.github.io/archos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/archos-en-dark.svg"><img src="assets/archos-en-light.svg" width="420" alt="ArchOS. Finds why a building’s cost changed and puts the answer on one A4 page"></picture></a>
+<a href="https://wndi1130-dot.github.io/ansim-ieum-demo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ansim-ieum-en-dark.svg"><img src="assets/ansim-ieum-en-light.svg" width="420" alt="Ansim Rhythm Ieum. Reads the day of an older person living alone, with home sensors and no camera"></picture></a>
+</p>
 
-## Before and after
+Code: [Simin Gamsi](https://github.com/wndi1130-dot/simin-gamsi) · [Shut Out](https://github.com/rnlwpql0928-ui/shutout) · [FIVE HANDLES](https://github.com/wndi1130-dot/five-handles) · [Works on Paper](https://github.com/wndi1130-dot/works-on-paper) · [Korea Industry Map](https://github.com/wndi1130-dot/kr-industry-map) · [NIGHT RELAY](https://github.com/wndi1130-dot/night-relay) · [ArchOS](https://github.com/wndi1130-dot/archos) · [Ansim Rhythm Ieum](https://github.com/wndi1130-dot/ansim-ieum-demo)<br>More demos: [Korean Law Atlas](https://rnlwpql0928-ui.github.io/kr-law-atlas/) · [Delegation Atlas](https://rnlwpql0928-ui.github.io/kr-delegation-atlas/) · [Terms Radar](https://terms-radar-2026.vercel.app) · [AI Model Atlas](https://wndi1130-dot.github.io/univ-ai-models-atlas/)
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bench-en-dark.svg"><img src="assets/bench-en-light.svg" width="100%" alt="Bar chart of before and after. Characters an AI had to read: 21,116 to 95, Scoring one long text: 99.7 ms to 1.1 ms, Sending 102 files: 496 ms to 113 ms, Fetching contest listings: 8.2 s to 1.98 s, Checking Hangul documents: 28m 3s to 9m 5s, Status bar memory: 175 MB to 104 MB."></picture></p>
+## 12 awards
 
-Gray is before, amber is after. I measured all of these on my own PC, so expect different numbers on yours. From top to bottom they come from [gui-token-diet](https://github.com/wndi1130-dot/gui-token-diet), [mcp-a2a-rust-bridge](https://github.com/wndi1130-dot/mcp-a2a-rust-bridge), [pocket-compute](https://github.com/wndi1130-dot/pocket-compute), [moa](https://github.com/wndi1130-dot/moa), [hancom-visual-qa-accelerator](https://github.com/wndi1130-dot/hancom-visual-qa-accelerator), [codex-notch](https://github.com/wndi1130-dot/codex-notch).
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/paint-0-dark.svg"><img src="assets/paint-0-light.svg" width="12" alt=""></picture> **Grand prize**
 
-## Fixes in other people's projects
+- [An electrical panel that helps prevent barn fires](https://wndi1130-dot.github.io/work/barn-panel/): Jeonbuk Idea Competition (Nov 12, 2026)
 
-[More than 20 of my pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Awndi1130-dot+-user%3Awndi1130-dot+-user%3Arnlwpql0928-ui&type=pullrequests) have been merged into over 10 projects.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/paint-1-dark.svg"><img src="assets/paint-1-light.svg" width="12" alt=""></picture> **First prize**
 
-| Project | What was wrong |
+- [A QR service that finds the next place with a free table](https://wndi1130-dot.github.io/work/night-relay/): Seoul Night Economy Hackathon (Dec 19, 2026)
+- [A better way to measure purchasing from social enterprises](https://wndi1130-dot.github.io/work/denominator/): National student contest on social enterprises (Dec 5, 2026)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/paint-2-dark.svg"><img src="assets/paint-2-light.svg" width="12" alt=""></picture> **Excellence award**
+
+- [An AI that finds climate-related projects in city budgets](https://wndi1130-dot.github.io/work/budget-reader/): Daegu climate open-data AI contest (Dec 18, 2026)
+- [A plan for forecasting potholes on expressways](https://wndi1130-dot.github.io/work/pothole/): Korea Expressway Corporation AI idea contest (Dec 9, 2026)
+- [A pre-check tool for data export reviews](https://wndi1130-dot.github.io/work/banchul/): Jeju AI Agent Challenge (Dec 3, 2026)
+- [Finding Jeonbuk companies with steady job growth](https://wndi1130-dot.github.io/work/employment-radar/): Jeonbuk youth AI and big data contest (Nov 26, 2026)
+- [Moving pickup spots so garbage trucks don’t reverse in alleys](https://wndi1130-dot.github.io/work/reverse-alley/): Residents’ ESG idea contest (Nov 3, 2026)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/paint-3-dark.svg"><img src="assets/paint-3-light.svg" width="12" alt=""></picture> **Honorable mention**
+
+- [A financial plan for the 60 months between retirement and pension](https://wndi1130-dot.github.io/work/income-bridge/): National student AI financial planning contest (Dec 7, 2026)
+- [A study of when customs classifies an item as a collectible](https://wndi1130-dot.github.io/work/heading-9705/): Customs research contest (Nov 3, 2026)
+- [A wheelchair ramp you can roll up and carry](https://wndi1130-dot.github.io/work/itda-ramp/): NEXT WAVE-UP idea league (Oct 30, 2026)
+- [Securing enough soil depth for large trees](https://wndi1130-dot.github.io/work/thin-green/): Seoul future spaces idea contest (Sep 30, 2026)
+
+## Open-source contributions
+
+[27 of my pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Awndi1130-dot+-user%3Awndi1130-dot+-user%3Arnlwpql0928-ui&type=pullrequests) have been merged into 16 projects. Some of the bug fixes:
+
+| Project | Bug |
 |---|---|
-| [nushell](https://github.com/nushell/nushell/pull/20381) | The config explorer counted bytes instead of characters |
-| [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk/pull/1786) | The streaming client choked on lines the spec allows |
-| [skim](https://github.com/skim-rs/skim/pull/1263) | Fuzzy matches came back with the wrong start position |
-| [ouch](https://github.com/ouch-org/ouch/pull/1188) | It crashed on RAR names ending in a letter like é |
+| [nushell](https://github.com/nushell/nushell/pull/20390) | Opening several files at once silently dropped the rest if one was a SQLite database |
+| [thiserror](https://github.com/dtolnay/thiserror/pull/482) | The derive macro emitted a second `where` clause when the type already had one |
+| [skim](https://github.com/skim-rs/skim/pull/1264) | Deleting a word in the search box could panic on multi-byte text |
+| [MCP rust-sdk](https://github.com/modelcontextprotocol/rust-sdk/pull/1786) | The streaming client rejected SSE lines that the spec allows |
+| [ouch](https://github.com/ouch-org/ouch/pull/1188) | It panicked on RAR names ending in a multi-byte letter like é |
+| [http](https://github.com/hyperium/http/pull/911) | It accepted `~` in a URI scheme, which the standard forbids |
 
 ## Tools
 
-**Working with AI agents**
+<details>
+<summary>21 tools I built for myself</summary><br>
 
-- [agent-harness-rs](https://github.com/wndi1130-dot/agent-harness-rs): stops a risky agent command before it runs, and watches the job until it finishes
-- [codex-notch](https://github.com/wndi1130-dot/codex-notch): a strip at the top of the Windows screen showing what each AI is doing and which one is waiting for me
-- [deepbug](https://github.com/wndi1130-dot/deepbug): looks for bug candidates in large open-source repos and throws out the false alarms
-- [open-onto](https://github.com/wndi1130-dot/open-onto): keeps every claim tied to its evidence and points out the ones with none
-- [mcp-a2a-rust-bridge](https://github.com/wndi1130-dot/mcp-a2a-rust-bridge): one feature, callable over two agent protocols
-- [gui-token-diet](https://github.com/wndi1130-dot/gui-token-diet): instructions that get an AI to read the part of the screen it needs instead of all of it
-- [poteto-playbook](https://github.com/wndi1130-dot/poteto-playbook): turns the mistakes I keep repeating into rules and tests
-- [blender-aaa-art-loop](https://github.com/wndi1130-dot/blender-aaa-art-loop): a routine for checking a 3D model against its reference before exporting
+**AI agents**
 
-**On my PC and phone**
+- [agent-harness-rs](https://github.com/wndi1130-dot/agent-harness-rs): blocks risky agent commands before they run and monitors the job
+- [codex-notch](https://github.com/wndi1130-dot/codex-notch): a Windows notch that shows the status of Codex and Claude sessions
+- [gui-token-diet](https://github.com/wndi1130-dot/gui-token-diet): a skill that makes agents read only the part of the screen they need (21,116 characters down to 95 in testing)
+- [mcp-a2a-rust-bridge](https://github.com/wndi1130-dot/mcp-a2a-rust-bridge): one Rust core served over both MCP and A2A (long-text scoring went from 99.7 ms to 1.1 ms)
+- [deepbug](https://github.com/wndi1130-dot/deepbug): finds bug candidates in open-source repos and filters out false positives
+- [open-onto](https://github.com/wndi1130-dot/open-onto): links every claim to its source and flags the ones without evidence
+- [boteye](https://github.com/wndi1130-dot/boteye): measures how much of a site AI crawlers can read without JavaScript
+- [poteto-playbook](https://github.com/wndi1130-dot/poteto-playbook): coding-agent skills that turn repeated mistakes into rules and tests
+- [blender-aaa-art-loop](https://github.com/wndi1130-dot/blender-aaa-art-loop): a Blender skill for comparing renders against references while modeling
 
-- [moa](https://github.com/wndi1130-dot/moa): pulls contest and hackathon listings from 18 sites and shows each one from sign-up to results on a single line
-- [phone-bridge](https://github.com/wndi1130-dot/phone-bridge): sends text, photos and files between Android and Windows with no cloud in between
-- [refclip](https://github.com/wndi1130-dot/refclip): saves reference images and videos from the web at original quality
-- [chalkak-pdf](https://github.com/wndi1130-dot/chalkak-pdf): photographs a sheet of paper, straightens it and saves a PDF
-- [pocket-compute](https://github.com/wndi1130-dot/pocket-compute): puts the old Android phone in my drawer to work on compute jobs
-- [github-ko-turbo](https://github.com/wndi1130-dot/github-ko-turbo): shows GitHub menus and prose in Korean and leaves the code alone
-- [hancom-visual-qa-accelerator](https://github.com/wndi1130-dot/hancom-visual-qa-accelerator): checks the structure of Hangul documents before anyone opens them
+**Desktop and mobile**
+
+- [moa](https://github.com/wndi1130-dot/moa): a Windows app that tracks deadlines from 18 contest sites (fetching went from 8.2 s to 1.98 s)
+- [phone-bridge](https://github.com/wndi1130-dot/phone-bridge): sends text, photos and files between Android and Windows without a cloud
+- [pocket-compute](https://github.com/wndi1130-dot/pocket-compute): turns a spare Android phone into a compute node
+- [refclip](https://github.com/wndi1130-dot/refclip): a Chrome extension that saves X and Pinterest images at original quality
+- [chalkak-pdf](https://github.com/wndi1130-dot/chalkak-pdf): an offline Android scanner that saves documents as PDF
+- [github-ko-turbo](https://github.com/wndi1130-dot/github-ko-turbo): a Chrome extension that translates GitHub menus and docs into Korean and leaves code alone
+- [hancom-visual-qa-accelerator](https://github.com/wndi1130-dot/hancom-visual-qa-accelerator): automated checks for Hangul (HWPX) documents (28 minutes down to 9)
 
 **Data and verification**
 
-- [thermo-core](https://github.com/wndi1130-dot/thermo-core): catches future data leaking into trading backtests
-- [univ-ai-models-atlas](https://github.com/wndi1130-dot/univ-ai-models-atlas): 210 open AI models from universities and labs, searchable by size and use
-- [same-sign](https://github.com/wndi1130-dot/same-sign): a collection of signs whose print and braille disagree
+- [thermo-core](https://github.com/wndi1130-dot/thermo-core): a linter that catches look-ahead bias in backtests
+- [algo-mathematician](https://github.com/wndi1130-dot/algo-mathematician): lower bounds for hypergraph Ramsey numbers, checked in Lean 4 (not yet replicated by a third party)
+- [ramsey-orbit](https://github.com/wndi1130-dot/ramsey-orbit): a fast verifier for the hypergraph Ramsey number R(6,6;5)
+- [univ-ai-models-atlas](https://github.com/wndi1130-dot/univ-ai-models-atlas): a catalog of 210 open AI models from universities and labs
+- [same-sign](https://github.com/wndi1130-dot/same-sign): research and app design around signs whose braille and print disagree
 
-## Awards
+Performance numbers were measured on my own PC.
 
-Twelve so far. The top one was a grand prize for a way to protect electrical panels in dusty, damp livestock barns (2026 Jeonbuk Idea Competition). NIGHT RELAY won First Prize at the 2026 Seoul night economy hackathon, and a proposal on how social-enterprise purchasing is measured won First Prize in a national student contest. The rest are in the [portfolio](https://wndi1130-dot.github.io/), with pictures.
+</details>
